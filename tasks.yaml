@@ -2238,6 +2238,28 @@ clusters:
   name: meta
   kind: domain
   items:
+  - id: lint-writers-no-prefix-2026-11-27
+    title: 'Declared-writers gate is RED: 7 commits carry no prefix at all (26-27 Nov) — needs an exempt ruling, not a declaration'
+    type: fix
+    domain: meta
+    priority: p1
+    status: active
+    summary: check_writers.py exit 1 since 2026-11-26. 7 no-prefix commits (26-27 Nov) plus 245 undeclared labels (was 119
+      on 2026-11-15). No automated remedy exists for a no-prefix commit.
+    captured: '2026-11-29'
+    source: lint 2026-11-29
+    gist: 'check_writers.py --vault ~/wiki exits 1 with "7 of 2275 commits since 2026-09-11 carry no prefix at all": f2f3ddce,
+      7e458942, a3da4c72, d50d69b5, a6fe127e (all 27 Nov, "Mark ... as context captured" CONTEXT.md migration work), 67ac4a08
+      (26 Nov, projects-setup-protocol into SESSION-MAP) and 54e4d7bd (26 Nov, a merge commit from claude/project-thread-xad5rs).
+      Undeclared labels also jumped 119 -> 245. writers.yaml is explicit that declaring a prefix cannot clear a commit that
+      has none: the only clearing paths are the validated exempt: block (one named sha, reason, date, Chin-approved) or nothing.'
+    next_step: 'Chin decides one of two: (a) authorise an exempt: entry per sha for all 7, if the CONTEXT.md migration commits
+      are accepted as legitimate hand-typed work, or (b) accept a permanently red writers gate for this vault, which writers.yaml
+      argues against because a check that cannot go green gets ignored. Separately, the 245 undeclared labels want one batched
+      declaration pass, done with a human reading the list rather than an agent declaring everything it saw.'
+    cluster: meta
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: lint-r10-entity-staleness
     title: 'R10: `entity` type at 48.4% stale vs <25% target — corrects a bad figure in the 2026-09-13 report'
     type: maintain
@@ -2273,6 +2295,8 @@ clusters:
       better retired than refreshed.'
     researched: 2026-10-11
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: entity 25/38 dated = 65.8% vs <25% — OVER, NINTH cycle (was 57.9%). No entity
+      page was refreshed between the two runs; the move is the 30-day window, not new rot.'
     - '2026-11-15 · hermes · lint 2026-11-15: entity 22/38 = 57.9% vs <25% — OVER, eighth cycle. Oldest: entities/steamquant-brand.md
       (152d), entities/agent-sprawl-fix-proposal.md (149d), entities/andrej-karpathy.md and entities/tim-scheuer.md (119d
       each). No undated entity pages.'
@@ -2653,6 +2677,9 @@ clusters:
       A2-diagnostic, A3-scoping-rubric, A5-retainer, A6-training, B1-first-contact-bot, B2-revenue-model (all 2026-09-27)
       and E15-price-comparison (2026-09-30).'
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: 8 project pages with no parseable updated: (was 9). projects/ai-studio/chief-of-staff/BRIEF.md
+      is now dated, so the set is exactly the eight projects/ai-studio/research/2026-09-27-A1,A2,A3,A5,A6,B1,B2 plus 2026-09-30-E15
+      files. Reported separately from the staleness percentages, as rule 10 requires.'
     - '2026-11-15 · hermes · lint 2026-11-15: 9 graded pages carry no parseable updated: (was 8), all type: project and all
       under projects/ai-studio — chief-of-staff/BRIEF.md, four A-series research notes, three B-series notes and 2026-09-30-E15-price-comparison.md.
       That is one more than the 8 this entry was opened for, so the set is growing rather than being repaired by the workspace
@@ -2690,6 +2717,10 @@ clusters:
       type entirely — if that happens the denominator falls back toward 8 and one stale page breaches it again.'
     researched: 2026-10-11
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: project 92/101 dated = 91.1% vs <10% — OVER, ELEVENTH cycle and the worst figure
+      this entry has recorded (was 79.4%). Denominator 101 dated project pages; a further 8 project pages carry no parseable
+      updated: and are reported separately under lint-r10-undated-graded-set. This is no longer only a date cliff: 81 pages
+      were already stale last cycle and 11 more crossed the line.'
     - '2026-11-15 · hermes · lint 2026-11-15: project 81/102 dated = 79.4% vs <10% — OVER, tenth cycle. Denominator is 102
       dated project pages of the 365 schema pages; 9 more project pages carry no parseable updated: and are reported separately
       under lint-r10-undated-graded-set. projects/ai-studio working notes remain the bulk of the denominator, which is why
@@ -2762,6 +2793,12 @@ clusters:
       pa-link captures — seven files, about seven weeks at one per run.'
     researched: 2026-10-11
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: 43 raw files, 14 uncited. This run FILED the create_source stubs the entry has
+      been asking for: _system/pending-deposits/20261129T032000-brain-lint.yaml carries 6 create_source intents for the July
+      pa-link captures (first-principles reel, open-source AI tools, AI-projects portfolio, systemcracker profile, Claude
+      reasoning manual, GitHub Spec Kit) plus an update_concept that adds the 24 Nov YouTube capture to its digest''s sources
+      list. The remaining 7 are the documented standing exclusions (4 Sep-11 captures the owner ordered removed, 3 Phase-3/5
+      test fixtures). Queue went from 0 intents to 1.'
     - '2026-11-15 · hermes · lint 2026-11-15: 42 raw files, 13 uncited, 0 intents queued in pending-deposits. Four of the
       13 are the standing exclusions (3 Phase-3 test captures; the Sep-11 captures the owner ordered removed). The other 9
       are six July pa-link captures plus Instagram captures from Sep 11 and Sep 22 never ingested. Unchanged from 2026-11-08.
@@ -2836,6 +2873,9 @@ clusters:
       folder and no moves — the rule asks for a ruling.'
     researched: 2026-10-11
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: 7 directories unclassified, GREW from 6 — 01 - Projects, 02 - Areas, bases,
+      brands, certs, research, and ideas is new this cycle. 14 root .md files unclassified, unchanged. Ninth cycle. This entry
+      needs the human ruling it has asked for every week; nothing in lint can settle it.'
     - '2026-11-15 · hermes · lint 2026-11-15: ninth cycle, and the set GREW again — 6 directories plus 14 root .md files.
       Directories: 01 - Projects, 02 - Areas, bases, brands, certs, research (research is NEW this cycle). Root files newly
       unclassified: .hermes.md. Still unclassified from before: 0xsteamboat-agent-macro-role.md, 0xsteamboat-build-summary.md,
@@ -2909,6 +2949,10 @@ clusters:
       taxonomy at write time. Also fix lint/analyze_helper.py''s taxonomy harvest (restrict it to backticked declarations)
       so the rule can fail at all.'
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: 45 distinct rogue values / 54 instances on digest pages, byte-identical to 2026-11-15
+      — SEVENTH cycle over target, no movement of any kind. Every instance sits on a type: digest page. The entry''s durable
+      fix is unchanged: a tag allowlist on the wiki-daily-digest skill. Seven cycles with the owner named and nothing shipped
+      is the pattern rules.md promotes; it is kept MED only because this entry is the action, not prose.'
     - '2026-11-15 · hermes · lint 2026-11-15: 45 distinct rogue values / 54 instances, every one on a digest page, sixth cycle
       over target. No rogue tag in the last week (latest is the 2026-11-08 digest). Top values 2 instances each: coach-change,
       food-logging, gebiz, incidents, lactose, linkedin, maintenance, spine, ssh; 36 values on one page each. Separately 16
@@ -2967,6 +3011,9 @@ clusters:
       (lint cycle 7): verified again — files 47 days old, fixture status held, no escalation. UPDATE 2026-08-30 (lint cycle
       8): files 54 days old, fixture status held, no escalation.'
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: rejected/20261011T032342-brain-lint.yaml now 49 days old (rule 14 wants >7d
+      escalated). Two 2026-07-07 files also sit there but they are Phase-3 test fixtures, not real rejects. log.md at 2,000
+      lines (<5,000, no rotation). reviewer-ledger.yaml parses.'
     - '2026-11-15 · hermes · lint 2026-11-15: 4 files in rejected/, one real intent at 34 days (20261011T032342-brain-lint.yaml,
       the refused quantscience carousel create_source). The other three are the July test fixtures. Rule 14 escalates anything
       past 7 days; this is the fourth report in a row naming it.'
@@ -3196,6 +3243,9 @@ clusters:
       pages of slack exists on this type.
     researched: 2026-09-27
     log:
+    - '2026-11-29 · hermes · lint 2026-11-29: moc 4/7 dated = 57.1% vs <25% — OVER, FIFTH cycle, unchanged for a third run.
+      Two of the four are the crypto-quant and sg-governance threads, both of which the dreamer has touched this cycle without
+      restamping updated:.'
     - '2026-11-15 · hermes · lint 2026-11-15: moc 4/7 = 57.1% vs <25% — OVER, fourth cycle. Stale: sg-governance-moc (105d),
       crypto-quant-moc (49d), creative-style-moc (41d), personal-systems-moc (35d). A dreamer weave pass touches these anyway
       and is the cheapest fix.'
@@ -3438,13 +3488,13 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
-  count: 13
-  total_count: 27
-  active_count: 13
+  count: 14
+  total_count: 28
+  active_count: 14
   delegated_count: 0
   done_count: 14
   p0_count: 0
-  p1_count: 0
+  p1_count: 1
   p2_count: 3
   p3_count: 10
 - emoji: ''
@@ -7348,6 +7398,6 @@ archive:
 - *id136
 - *id137
 - *id138
-updated_at: 2026-11-28 21:30:24 SGT
-total_active: 125
+updated_at: 2026-11-29 03:24:48 SGT
+total_active: 126
 total_done: 138
