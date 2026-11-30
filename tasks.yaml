@@ -4462,17 +4462,18 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   - id: system-issues-open
-    title: System issues awaiting your decision (8 open, oldest 5d)
+    title: System issues awaiting your decision (10 open, oldest 6d)
     type: discuss
     domain: devops
     priority: p1
     status: active
-    summary: '8 unresolved system issue(s), oldest 5 day(s). Recurring failures: Second Brain — Index Rebuild (6h belt-and-braces).
-      Unanswered asks: say go and I will correct that one note so it points at the real file. (open 3d, asked 1x); choose
-      A to fix the watchdog''s check, or B to leave it silent-free and noisy. Reply "A" or "B". (open 5d, asked 1x); on **kobo**,
-      in an SSH window or any Claude Code pane, run this to stop the phantom launcher only, the serving gateway keeps running:
-      (open 3d, asked 1x); turn off the spare gateway starter, every bot keeps running. (open 4d, asked 2x); choose how the
-      gateway should be supervised from here. (open 3d, asked 1x).'
+    summary: '10 unresolved system issue(s), oldest 6 day(s). Recurring failures: Second Brain — Index Rebuild (6h belt-and-braces);
+      📊 Health Snapshot — Daily. Unanswered asks: approve me restoring those thirteen rules into the companion notes the trimmed
+      file now points at. (open 3d, asked 1x); say go and I will correct that one note so it points at the real file. (open
+      4d, asked 1x); choose A to fix the watchdog''s check, or B to leave it silent-free and noisy. Reply "A" or "B". (open
+      6d, asked 1x); on **kobo**, in an SSH window or any Claude Code pane, run this to stop the phantom launcher only, the
+      serving gateway keeps running: (open 3d, asked 1x); turn off the spare gateway starter, every bot keeps running. (open
+      4d, asked 2x).'
     captured: 2026-09-14
     source: system-topic-triage cron
     notes: Written by issue_escalate.py. Closes itself when the queue empties.
@@ -7398,6 +7399,6 @@ archive:
 - *id136
 - *id137
 - *id138
-updated_at: 2026-11-29 21:30:22 SGT
+updated_at: 2026-11-30 09:30:20 SGT
 total_active: 126
 total_done: 138
