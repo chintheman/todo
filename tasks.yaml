@@ -1946,6 +1946,21 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
+  - id: 2026-12-01-d1-secret-file-guard-blocks-agents
+    title: D1 secret-file guard blocks agents from starting a throwaway TLS Postgres for release rehearsals
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: The Bryant release runner requires verify-full TLS, so no agent could rehearse the runner commands on scratch;
+      the release goes ahead on unit-test evidence instead of a rehearsal of the real sheet
+    captured: '2026-12-01'
+    source: claude-code session
+    next_step: Add a committed one-command rehearsal script to wa-command-centre (TLS scratch server, events, runner with
+      a fake cc_release.py) and allow that one reviewed command in the D1 guard; Chin approves the guard change
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: 2026-09-29-d7-test-harness-writes-into-the
     title: D7 test harness writes into the real watch-only log
     type: fix
@@ -2303,14 +2318,14 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
-  count: 30
-  total_count: 34
-  active_count: 30
+  count: 31
+  total_count: 35
+  active_count: 31
   delegated_count: 0
   done_count: 4
   p0_count: 0
   p1_count: 0
-  p2_count: 28
+  p2_count: 29
   p3_count: 2
 - emoji: ''
   name: meta
@@ -7477,6 +7492,6 @@ archive:
 - *id136
 - *id137
 - *id138
-updated_at: 2026-12-01 14:00:19 SGT
-total_active: 131
+updated_at: 2026-12-01 15:00:17 SGT
+total_active: 132
 total_done: 138
