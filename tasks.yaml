@@ -1806,6 +1806,38 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
+  - id: 2026-12-01-bryant-google-cloud-free-trial-ends
+    title: 'Bryant Google Cloud free trial ends in about 64 days (from 1 Dec): upgrade to a paid account or the Phase 1 worker
+      stops'
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: Google stops services when a free trial ends without an upgrade; the command centre worker would stop and cards
+      go stale with no alert beyond the dashboard
+    captured: '2026-12-01'
+    source: claude-code session
+    next_step: Tell Chin and Bryant before the trial ends; Bryant upgrades the billing account (cost about US$7 a month per
+      the release ask); then confirm the worker still runs
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
+  - id: 2026-12-01-bryant-google-chin-personal-account-holds
+    title: 'Bryant Google: Chin personal account holds Secret Manager Admin on premium-properties-cc, so it can read the new
+      map keys and worker password'
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: Plan rule is that Chin never reads key values; CLIENT.md 5 Nov handover already says remove Chin's five roles;
+      a stolen Chin Google session would expose the encryption keys
+    captured: '2026-12-01'
+    source: claude-code session
+    next_step: After the Phase 1 release, ask Chin to swap Secret Manager Admin for Secret Version Adder or remove his five
+      roles, signed in as Bryant; also decide whether to delete the disabled command-centre-sa key (permanent, own ask)
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: 2026-11-23-bryant-pm-keep-alive-gives-up
     title: Bryant PM keep-alive gives up silently
     type: fix
@@ -2037,6 +2069,21 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
+  - id: 2026-12-01-studio-wrap-client-google-cloud-setup
+    title: 'Studio: wrap client Google Cloud setup runbooks into one checked Cloud Shell script'
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: Bryant Phase 1 setup is 13 manual paste steps for Chin; each paste is a chance for a slip and costs his time;
+      memory rule says a runbook of steps is a design failure
+    captured: '2026-12-01'
+    source: claude-code session
+    next_step: For Bryant Phase 2 (and later clients), write setup.sh that runs each runbook step with its read-back check,
+      stops at the first failure, prompts only for secrets at hidden prompts; Panel review before first use
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: 2026-09-27-switch-d7-from-watch-only-to
     title: Switch D7 from watch-only to enforcing
     type: fix
@@ -2256,14 +2303,14 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
-  count: 27
-  total_count: 31
-  active_count: 27
+  count: 30
+  total_count: 34
+  active_count: 30
   delegated_count: 0
   done_count: 4
   p0_count: 0
   p1_count: 0
-  p2_count: 25
+  p2_count: 28
   p3_count: 2
 - emoji: ''
   name: meta
@@ -7430,6 +7477,6 @@ archive:
 - *id136
 - *id137
 - *id138
-updated_at: 2026-12-01 13:00:19 SGT
-total_active: 128
+updated_at: 2026-12-01 14:00:19 SGT
+total_active: 131
 total_done: 138
