@@ -1820,6 +1820,37 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
+  - id: 2026-12-01-bryant-phase-2-handover-4-conflicts
+    title: 'Bryant Phase 2 handover: 4 conflicts to settle before build (reminder schedule 7/3/1 vs 7/11/15, Home tiles 3
+      vs 7, headline 24 vs 27 px, app needs its own reader role)'
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: The build session would implement the wrong reminder days or tile count, and a dashboard reading Phase 1 data
+      has no defined login; the new role is an ask to Chin
+    captured: '2026-12-01'
+    source: claude-code session
+    next_step: Put the four conflicts to Chin one at a time in the Phase 2 plan, settle in phase2-design-r4/HANDOVER.md section
+      10 before any Phase 2 build step
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
+  - id: 2026-12-01-bryant-phase-2-screens-fresh-visual
+    title: 'Bryant Phase 2 screens: fresh visual review, PNG exports and HANDOVER.md read-through still owed'
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: The handover was written from HTML, not from seen screens; no review since the 24 Nov fix pass, so layout errors
+      could be built in
+    captured: '2026-12-01'
+    source: claude-code session
+    next_step: Export the 23 frames as PNG at 390 and 1440 into phase2-design-r4/preview, run canvas-check and visual-reviewer,
+      then read HANDOVER.md before it goes to a builder
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: 2026-09-19-concierge-bot-is-dormant-revival-needs
     title: 'Concierge bot is dormant: revival needs 3 gaps closed first'
     type: fix
@@ -2225,14 +2256,14 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
-  count: 25
-  total_count: 29
-  active_count: 25
+  count: 27
+  total_count: 31
+  active_count: 27
   delegated_count: 0
   done_count: 4
   p0_count: 0
   p1_count: 0
-  p2_count: 23
+  p2_count: 25
   p3_count: 2
 - emoji: ''
   name: meta
@@ -7399,6 +7430,6 @@ archive:
 - *id136
 - *id137
 - *id138
-updated_at: 2026-12-01 09:30:18 SGT
-total_active: 126
+updated_at: 2026-12-01 13:00:19 SGT
+total_active: 128
 total_done: 138
