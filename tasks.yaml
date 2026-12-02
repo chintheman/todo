@@ -4561,12 +4561,12 @@ clusters:
     priority: p1
     status: active
     summary: '8 unresolved system issue(s), oldest 6 day(s). Recurring failures: Second Brain — Index Rebuild (6h belt-and-braces);
-      📊 Health Snapshot — Daily. Unanswered asks: approve me restoring those thirteen rules into the companion notes the trimmed
-      file now points at. (open 5d, asked 1x); approve adding the project standard and the setup-change rule to Hermes'' rules,
-      so I follow the same process when I (open 4d, asked 1x); say go and I will correct that one note so it points at the
-      real file. (open 6d, asked 1x); on **kobo**, in an SSH window or any Claude Code pane, run this to stop the phantom
-      launcher only, the serving gateway keeps running: (open 5d, asked 1x); turn off the spare gateway starter, every bot
-      keeps running. (open 6d, asked 2x).'
+      📊 Health Snapshot — Daily. Unanswered asks: the 5 drafts are waiting on a merge or a close label, and that step is yours.
+      (open 3d, asked 1x); approve me restoring those thirteen rules into the companion notes the trimmed file now points
+      at. (open 5d, asked 1x); approve adding the project standard and the setup-change rule to Hermes'' rules, so I follow
+      the same process when I (open 5d, asked 1x); say go and I will correct that one note so it points at the real file.
+      (open 6d, asked 1x); on **kobo**, in an SSH window or any Claude Code pane, run this to stop the phantom launcher only,
+      the serving gateway keeps running: (open 6d, asked 1x).'
     captured: 2026-09-14
     source: system-topic-triage cron
     notes: Written by issue_escalate.py. Closes itself when the queue empties.
@@ -7492,6 +7492,6 @@ archive:
 - *id136
 - *id137
 - *id138
-updated_at: 2026-12-02 09:30:17 SGT
+updated_at: 2026-12-02 21:30:18 SGT
 total_active: 132
 total_done: 138
