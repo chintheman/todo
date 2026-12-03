@@ -1913,6 +1913,21 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
+  - id: 2026-12-03-correction-m4-offline-problem-is-the
+    title: 'Correction: M4 offline problem is the home Wi-Fi, not the VPN'
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: On personal hotspot the M4 has internet with the VPN off, so the earlier kill-switch guess is likely wrong; home
+      Wi-Fi without VPN fails
+    captured: '2026-12-03'
+    source: claude-code session
+    next_step: 'On the M4 home Wi-Fi: System Settings, Wi-Fi, Details: check DNS servers (remove any manual VPN DNS), Proxies
+      off, then renew DHCP lease'
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: 2026-11-24-culinex-questionnaire-claim-screen-accessibility
     title: 'Culinex questionnaire: claim screen accessibility fixes (visual-reviewer trial)'
     type: fix
@@ -2020,6 +2035,34 @@ clusters:
     source: claude-code session
     next_step: 'Decide the trigger point: incorporate at the first T2/T3 build that touches a client''s live production system,
       or at SGD 5,000/mo recurring, whichever comes first.'
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
+  - id: 2026-12-03-kobo-screen-sharing-refused-claude-in
+    title: Kobo screen sharing refused; Claude in Chrome not set up
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: QA cannot check live claude.ai pages itself; Chin must tap each one
+    captured: '2026-12-03'
+    source: claude-code session
+    next_step: 'At kobo: System Settings, General, Sharing, Screen Sharing off then on; then install claude.ai/chrome and
+      connect with /chrome'
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
+  - id: 2026-12-03-m4-loses-all-internet-when-its
+    title: M4 loses all internet when its VPN is off
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: Chin cannot screen share to kobo over the home network and is offline whenever the VPN drops
+    captured: '2026-12-03'
+    source: claude-code session
+    next_step: Chin checks the M4 VPN app for a kill switch or block-without-VPN setting and turns on allow local network
+      access
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
@@ -2318,14 +2361,14 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
-  count: 31
-  total_count: 35
-  active_count: 31
+  count: 34
+  total_count: 38
+  active_count: 34
   delegated_count: 0
   done_count: 4
   p0_count: 0
   p1_count: 0
-  p2_count: 29
+  p2_count: 32
   p3_count: 2
 - emoji: ''
   name: meta
@@ -7492,6 +7535,6 @@ archive:
 - *id136
 - *id137
 - *id138
-updated_at: 2026-12-03 09:30:19 SGT
-total_active: 132
+updated_at: 2026-12-03 14:00:19 SGT
+total_active: 135
 total_done: 138
