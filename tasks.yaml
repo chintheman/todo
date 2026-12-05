@@ -365,7 +365,7 @@ clusters:
     cluster_emoji: 🧠
     cluster_kind: project
   archive:
-  - &id048
+  - &id047
     id: context-engineering-research
     title: Context engineering research and optimisation
     type: research
@@ -392,7 +392,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id024
+  - &id023
     id: compaction-prompt-tuning
     title: Compaction prompt audit and tuning
     type: build
@@ -423,7 +423,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id021
+  - &id020
     id: hotcore-retrieval-split
     title: Hot core — retrieve situational rules instead of loading them every call
     type: build
@@ -452,7 +452,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id047
+  - &id046
     id: memory-ablation-harness
     title: Memory ablation harness — prove the Spine tiers work
     type: discuss
@@ -479,7 +479,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id091
+  - &id089
     id: memory-audit-review
     title: Memory Audit — Honcho GO/NO-GO decision
     type: discuss
@@ -501,7 +501,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id112
+  - &id110
     id: review-memory-recommendations
     title: Review memory recommendations against Hermes memory solution
     type: research
@@ -518,7 +518,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id131
+  - &id129
     id: subagent-model-verify
     title: Memory Audit — Verify subagent routing (DeepSeek V4 Pro)
     type: build
@@ -533,7 +533,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id134
+  - &id132
     id: context-engine-explore
     title: Memory Audit — Explore context engine plugin
     type: discuss
@@ -548,7 +548,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id132
+  - &id130
     id: supermemory-dedup-cron
     title: Memory Audit — Periodic Supermemory dedup + TTL cron
     type: discuss
@@ -563,7 +563,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id133
+  - &id131
     id: hw-to-wiki-migration
     title: Memory Audit — Migrate [HW] entries from MEMORY.md to Wiki
     type: discuss
@@ -578,7 +578,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id020
+  - &id019
     id: obsidian-verify-learn-tune
     title: Obsidian — verify the build, learn the tool, tune the settings
     type: build
@@ -606,7 +606,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id022
+  - &id021
     id: obsidian-power-use-cases
     title: Obsidian Power Use Cases — Opus 5 vault-tailored research
     type: research
@@ -627,7 +627,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id076
+  - &id075
     id: learn-obsidian
     title: How to Use Obsidian — Personal Knowledge Management
     type: research
@@ -644,7 +644,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id117
+  - &id115
     id: qol-second-brain-apps
     title: Brainstorm QoL applications around second brain
     type: discuss
@@ -660,7 +660,7 @@ clusters:
     cluster: Memory & Knowledge System
     cluster_emoji: 🧠
     cluster_kind: project
-  - &id113
+  - &id111
     id: graphify-integration
     title: Integrate Graphify — knowledge graph for Claude Code/Codex/Hermes
     type: build
@@ -695,7 +695,7 @@ clusters:
   kind: project
   items: []
   archive:
-  - &id086
+  - &id084
     id: openwa-eval
     title: Evaluate OpenWA — self-hosted WhatsApp API gateway (free Twilio alternative)
     type: build
@@ -717,7 +717,7 @@ clusters:
     cluster: Agentic Marketing Concierge
     cluster_emoji: 🛎️
     cluster_kind: project
-  - &id033
+  - &id032
     id: agentic-concierge-architecture
     title: 'Agentic Marketing Concierge — architecture decision: Hermes ops ring vs Hermes-profile rebuild'
     type: discuss
@@ -742,7 +742,7 @@ clusters:
     cluster: Agentic Marketing Concierge
     cluster_emoji: 🛎️
     cluster_kind: project
-  - &id029
+  - &id028
     id: agentic-concierge-campaign-alerts
     title: Concierge ops ring — campaign end-date alert cron
     type: discuss
@@ -762,7 +762,7 @@ clusters:
     cluster: Agentic Marketing Concierge
     cluster_emoji: 🛎️
     cluster_kind: project
-  - &id027
+  - &id026
     id: agentic-concierge-portfolio-digest
     title: Concierge ops ring — weekly client portfolio digest
     type: discuss
@@ -781,7 +781,7 @@ clusters:
     cluster: Agentic Marketing Concierge
     cluster_emoji: 🛎️
     cluster_kind: project
-  - &id028
+  - &id027
     id: agentic-concierge-backup
     title: Concierge ops ring — local data backup (client data is gitignored)
     type: discuss
@@ -801,7 +801,7 @@ clusters:
     cluster: Agentic Marketing Concierge
     cluster_emoji: 🛎️
     cluster_kind: project
-  - &id026
+  - &id025
     id: agentic-concierge-multiplatform
     title: Concierge reach — WhatsApp or multi-platform for Glenn
     type: discuss
@@ -1005,7 +1005,7 @@ clusters:
   kind: project
   items: []
   archive:
-  - &id075
+  - &id074
     id: grief-management-voice-journal
     title: Grief Management — private voice journal website/app
     type: build
@@ -1038,7 +1038,7 @@ clusters:
     cluster: Grief 'Management'
     cluster_emoji: 💔
     cluster_kind: project
-  - &id138
+  - &id136
     id: gtm-second-brain
     title: GTM Second Brain — /raw capture + canonical agent index
     type: build
@@ -1515,7 +1515,7 @@ clusters:
     cluster_emoji: 🏠
     cluster_kind: project
   archive:
-  - &id049
+  - &id048
     id: bday-picker-page
     title: Birthday picker page at /bday (wife picks dinner + staycation from Amex Platinum perks)
     type: build
@@ -1728,7 +1728,7 @@ clusters:
     cluster_emoji: 🖥️
     cluster_kind: project
   archive:
-  - &id025
+  - &id024
     id: m1-status-system
     title: M1 Status — cloud-watched status system for the M1 Mac
     type: build
@@ -2278,7 +2278,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id016
+  - &id015
     id: 2026-09-12-verify-the-vault-enforcement-stack-on
     title: Verify the vault enforcement stack on its first unattended runs
     type: fix
@@ -2393,6 +2393,12 @@ clusters:
       are accepted as legitimate hand-typed work, or (b) accept a permanently red writers gate for this vault, which writers.yaml
       argues against because a check that cannot go green gets ignored. Separately, the 245 undeclared labels want one batched
       declaration pass, done with a human reading the list rather than an agent declaring everything it saw.'
+    log:
+    - '2026-12-06 · hermes · lint 2026-12-06: still exit 1 — the SAME seven no-prefix commits (f2f3ddce, 7e458942, a3da4c72,
+      d50d69b5, a6fe127e, 67ac4a08, 54e4d7bd), now 7 of 2,443 commits since the 2026-09-11 cutover. Undeclared labels rose
+      245 -> 257. No commit has been amended; the exempt ruling is still the only clearing path. Negative control PASSED this
+      cycle: --negative-control reports 312 undeclared of 2,860 since 2026-07-13, so the check can still fail on pre-cutover
+      history (quarterly proof satisfied).'
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
@@ -2431,6 +2437,9 @@ clusters:
       better retired than refreshed.'
     researched: 2026-10-11
     log:
+    - '2026-12-06 · hermes · lint 2026-12-06: entity 25/39 dated = 64.1% vs <25% — OVER, TENTH cycle. Denominator rose 38
+      -> 39; stale count held at 25, so the share eased 0.7 points only because a fresh page joined the denominator. No entity
+      page was refreshed.'
     - '2026-11-29 · hermes · lint 2026-11-29: entity 25/38 dated = 65.8% vs <25% — OVER, NINTH cycle (was 57.9%). No entity
       page was refreshed between the two runs; the move is the 30-day window, not new rot.'
     - '2026-11-15 · hermes · lint 2026-11-15: entity 22/38 = 57.9% vs <25% — OVER, eighth cycle. Oldest: entities/steamquant-brand.md
@@ -2568,6 +2577,38 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
+  - id: lint-rejected-cleanup
+    title: 'Clear: rejected/ test artifacts from Phase 3 (lint R14)'
+    type: maintain
+    domain: meta
+    priority: p3
+    status: active
+    summary: 'Two rejected intent files in ~/wiki/_system/pending-deposits/rejected/ have been sitting for 12 days (>7d threshold):
+      1. 20260707T100300-test-04-rogue-tag.yaml 2. 20260707T100500-test-06-malformed.yaml Both are Phase 3 acceptance test
+      artifacts. Per BRAIN.md §11a, rejected/ intents >7d become task-registry entries for human review. Action: confirm deletion
+      or archive.'
+    captured: 2026-07-19
+    source: lint-cron-2026-07-19 @ R14
+    notes: 'Files were correctly rejected (rogue tag, malformed YAML). They are test artifacts with no real data. Human sign-off
+      needed to delete. UPDATE 2026-08-09 (lint cycle 5): files now 33 days old. Still awaiting human sign-off; carried forward
+      unchanged. UPDATE 2026-08-16 (lint cycle 6): status marked done — consistent with the 2026-08-12 sweep that resolved
+      the sibling Phase 3 test artifacts (injection source + contradiction flag) as "keep as permanent test". Rejected/ files
+      retained as permanent test fixtures, matching that resolution; no further lint escalation expected. UPDATE 2026-08-23
+      (lint cycle 7): verified again — files 47 days old, fixture status held, no escalation. UPDATE 2026-08-30 (lint cycle
+      8): files 54 days old, fixture status held, no escalation.'
+    log:
+    - '2026-12-06 · hermes · lint 2026-12-06: rejected/20261011T032342-brain-lint.yaml now 56 days old (rule 14 wants >7d
+      escalated); no one has cleared it. Reactivated from done to active. The two 2026-07-07 files are Phase-3 test fixtures,
+      not real rejects. log.md 2,106 lines (<5,000, no rotation). reviewer-ledger.yaml parses.'
+    - '2026-11-29 · hermes · lint 2026-11-29: rejected/20261011T032342-brain-lint.yaml now 49 days old (rule 14 wants >7d
+      escalated). Two 2026-07-07 files also sit there but they are Phase-3 test fixtures, not real rejects. log.md at 2,000
+      lines (<5,000, no rotation). reviewer-ledger.yaml parses.'
+    - '2026-11-15 · hermes · lint 2026-11-15: 4 files in rejected/, one real intent at 34 days (20261011T032342-brain-lint.yaml,
+      the refused quantscience carousel create_source). The other three are the July test fixtures. Rule 14 escalates anything
+      past 7 days; this is the fourth report in a row naming it.'
+    cluster: meta
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: lint-e1-engine-vault-coupling
     title: 'E1 boundary: engine lint helpers hardcode vault page paths'
     type: maintain
@@ -2657,6 +2698,28 @@ clusters:
       old file as references/human-index.md'', and that page DOES exist in the vault - so by the rule''s stated intent (''a
       page path is personal data'') it is a hit. It is a generic planning example, not a hardcoded helper path, so it is reported
       at MED and belongs in the same one-line pass as the paradex example.'
+    cluster: meta
+    cluster_emoji: ''
+    cluster_kind: domain
+  - id: lint-e2-brain-capture-section-000
+    title: 'E2: brain-capture v1.3.0 still cites BRAIN.md section 0.0, which names nothing'
+    type: fix
+    domain: meta
+    priority: p3
+    status: active
+    summary: 'E2 FAIL persists: one dead section pointer in brain-capture. The four design-mandated role skills (retriever,
+      updater, dreamer, reviewer) all pass.'
+    captured: '2026-12-06'
+    source: lint 2026-12-06
+    gist: brain-capture/SKILL.md line 195 maps Instagram to 'Workflow section 0.0'. BRAIN.md section 0 holds seven numbered
+      Prime Directives and no decimal subsection labels, so section 0.0 cannot resolve. The same skill cites section 0.6 at
+      line 140, which reads as directive 6 and is tolerable, but 0.0 is a dead pointer. The other four role skills cite only
+      sections 3 to 8 and 11a, all real headings. Carried unchanged from the 2026-11-29 report.
+    next_step: Replace 'Workflow section 0.0' with the intended reference (BRAIN.md section 7 Workflows, or the specific ingest
+      step) and re-run E2 next cycle; do not let an agent invent a section 0.0 heading in BRAIN.md.
+    log:
+    - '2026-12-06 - hermes - lint 2026-12-06: verified live. BRAIN.md headings are 0,1,2,3,4,5,6,7,8,9,10,11,11a,12,13; section
+      0.0 is absent. brain-capture is the extra fifth brain-* skill, not one of the four role skills, but E2 says every skill.'
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
@@ -2813,6 +2876,8 @@ clusters:
       A2-diagnostic, A3-scoping-rubric, A5-retainer, A6-training, B1-first-contact-bot, B2-revenue-model (all 2026-09-27)
       and E15-price-comparison (2026-09-30).'
     log:
+    - '2026-12-06 · hermes · lint 2026-12-06: 8 project pages with no parseable updated:, unchanged — the same A1, A2, A3,
+      A5, A6, B1, B2 (2026-09-27) and E15 (2026-09-30). Reported separately from the staleness percentages, as rule 10 requires.'
     - '2026-11-29 · hermes · lint 2026-11-29: 8 project pages with no parseable updated: (was 9). projects/ai-studio/chief-of-staff/BRIEF.md
       is now dated, so the set is exactly the eight projects/ai-studio/research/2026-09-27-A1,A2,A3,A5,A6,B1,B2 plus 2026-09-30-E15
       files. Reported separately from the staleness percentages, as rule 10 requires.'
@@ -2820,6 +2885,51 @@ clusters:
       under projects/ai-studio — chief-of-staff/BRIEF.md, four A-series research notes, three B-series notes and 2026-09-30-E15-price-comparison.md.
       That is one more than the 8 this entry was opened for, so the set is growing rather than being repaired by the workspace
       ruling alone.'
+    cluster: meta
+    cluster_emoji: ''
+    cluster_kind: domain
+  - id: lint-r10-moc-staleness
+    title: 'R10: `moc` type at 28.6% stale vs <25% target (new this cycle)'
+    type: maintain
+    domain: meta
+    priority: p3
+    status: active
+    summary: 'Graded per type from parseable `updated:`. moc: 2 of 7 over 30 days = 28.6% against <25% — OVER. The stale pair:
+      mocs/sg-governance-moc.md (updated 2026-08-02, 49 days) and mocs/creative-style-moc.md (updated 2026-08-16, 35 days).
+      The other five MOCs all carry updated: 2026-09-20 — the dreamer''s 2026-09-20 run fixed 5 blank index summaries and
+      wove 5 MOCs (commit 4df3dd71), which is why the type is only just over rather than well over. Denominator 44 graded
+      dated pages; 0 undated. UPDATE 2026-09-27 (lint cycle 12): moc 1 of 7 over 30 days = 14.3% vs <25% — INSIDE target,
+      breach cleared. mocs/creative-style-moc.md was re-woven during the week and is current; mocs/sg-governance-moc.md remains
+      the single stale page at 56d. This is the mirror of last cycle: a seven-page type breaches or clears on one page, which
+      is a property of grading a small type by share rather than a content signal.'
+    captured: '2026-09-20'
+    source: lint-cron-2026-09-20 @ R10
+    resolution: 'Closed 2026-09-27 (lint cycle 12): moc 1 of 7 over 30 days = 14.3%, inside the <25% target. mocs/creative-style-moc.md
+      was re-woven and is current; mocs/sg-governance-moc.md remains stale at 56d and is the only stale MOC. A future cycle
+      raises a fresh entry if the type breaches again — on a denominator of seven, one page decides it.'
+    notes: 'First cycle this type has been over — it was 0 of 7 on 2026-09-13. The cause is not neglect but a targeted pass:
+      the dreamer update touched five MOCs and missed two, so a single-page gap now reads as a type-level breach on a denominator
+      of seven. That is a property of grading a small type by share, not a new content problem, and it is worth noting because
+      a 7-page type can breach or clear on one page. Same pass that produced the 0% last cycle.'
+    gist: 2 of 7 MOC pages have not been touched in over 30 days (28.6%) against a <25% target. Last cycle the type was 0%.
+      Five MOCs were rewritten by the dreamer on 2026-09-20 and are current; these two were not included in that pass.
+    next_step: Closed. The page to watch if the type breaches again is mocs/sg-governance-moc.md (56d, the oldest MOC); 0
+      pages of slack exists on this type.
+    researched: 2026-09-27
+    log:
+    - '2026-12-06 · hermes · lint 2026-12-06: moc 4/7 dated = 57.1% vs <25% — OVER, SIXTH cycle, unchanged for a fourth run
+      (same four MOCs). Status corrected active here: the entry read done from its 2026-09-27 closure while five later log
+      lines record it over target again.'
+    - '2026-11-29 · hermes · lint 2026-11-29: moc 4/7 dated = 57.1% vs <25% — OVER, FIFTH cycle, unchanged for a third run.
+      Two of the four are the crypto-quant and sg-governance threads, both of which the dreamer has touched this cycle without
+      restamping updated:.'
+    - '2026-11-15 · hermes · lint 2026-11-15: moc 4/7 = 57.1% vs <25% — OVER, fourth cycle. Stale: sg-governance-moc (105d),
+      crypto-quant-moc (49d), creative-style-moc (41d), personal-systems-moc (35d). A dreamer weave pass touches these anyway
+      and is the cheapest fix.'
+    - '2026-11-01 · hermes · lint 2026-11-01: moc 2/7 = 28.6% vs <25% — still over, third cycle. The two stale members are
+      sg-governance-moc (91d) and crypto-quant-moc (35d, newly over). Seven pages is a small enough set that one refresh clears
+      the target, so this stays the cheapest of the three stale findings to close.'
+    - '2026-09-27 · hermes · lint 2026-09-27: moc 1/7 = 14.3% vs <25% — back INSIDE target. Type breach cleared, entry closed.'
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
@@ -2853,6 +2963,10 @@ clusters:
       type entirely — if that happens the denominator falls back toward 8 and one stale page breaches it again.'
     researched: 2026-10-11
     log:
+    - '2026-12-06 · hermes · lint 2026-12-06: project 97/102 dated = 95.1% vs <10% — OVER, TWELFTH cycle, worst figure this
+      entry has recorded (was 91.1%). Denominator 102 dated project pages; a further 8 project pages carry no parseable updated:
+      and are reported separately under lint-r10-undated-graded-set. 97 stale of 102 is effectively every dated project page
+      older than 30 days; the type is not refreshing at all.'
     - '2026-11-29 · hermes · lint 2026-11-29: project 92/101 dated = 91.1% vs <10% — OVER, ELEVENTH cycle and the worst figure
       this entry has recorded (was 79.4%). Denominator 101 dated project pages; a further 8 project pages carry no parseable
       updated: and are reported separately under lint-r10-undated-graded-set. This is no longer only a date cliff: 81 pages
@@ -2929,6 +3043,11 @@ clusters:
       pa-link captures — seven files, about seven weeks at one per run.'
     researched: 2026-10-11
     log:
+    - '2026-12-06 · hermes · lint 2026-12-06: 43 raw files, 4 uncited — backlog CLEARED. The seven actionable captures filed
+      as intents on 2026-11-29 were drained (six create_source stubs plus one update_concept), so the queue is empty and the
+      remaining four are the documented standing exclusions: raw/2026-07/2026-07-07-qa-verification-test-1783357484.md, raw/2026-07/2026-07-07-test-capture-verification.md,
+      and the two 2026-09-11 volatility verification memos. No new capture this week (0 raw adds in 7 days). An exclusion
+      list in lint-config would stop these four being re-reported forever.'
     - '2026-11-29 · hermes · lint 2026-11-29: 43 raw files, 14 uncited. This run FILED the create_source stubs the entry has
       been asking for: _system/pending-deposits/20261129T032000-brain-lint.yaml carries 6 create_source intents for the July
       pa-link captures (first-principles reel, open-source AI tools, AI-projects portfolio, systemcracker profile, Claude
@@ -3009,6 +3128,11 @@ clusters:
       folder and no moves — the rule asks for a ruling.'
     researched: 2026-10-11
     log:
+    - '2026-12-06 · hermes · lint 2026-12-06: 5 top-level directories are named nowhere in RESOLVER.md (bases, brands, certs,
+      ideas, research), unchanged. 01 - Projects and 02 - Areas ARE covered by the "00 through 03" clause even though not
+      named individually. Root .md files not named individually: 11 of 15 (all except RESOLVER.md, SCHEMA.md, index.md, log.md),
+      though RESOLVER has a blanket "project-specific .md files at the vault root" clause. TENTH cycle; still needs one human
+      RESOLVER edit.'
     - '2026-11-29 · hermes · lint 2026-11-29: 7 directories unclassified, GREW from 6 — 01 - Projects, 02 - Areas, bases,
       brands, certs, research, and ideas is new this cycle. 14 root .md files unclassified, unchanged. Ninth cycle. This entry
       needs the human ruling it has asked for every week; nothing in lint can settle it.'
@@ -3051,6 +3175,31 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
+  - id: lint-r5-orphans-over-target-2026-12-06
+    title: 'R5: orphans at 16/304 = 5.3% vs under-5% target, first cycle over (was 10)'
+    type: maintain
+    domain: meta
+    priority: p3
+    status: active
+    summary: 'Orphans 16/304 = 5.3%, just over the under-5% target, up from 10/292 last cycle. The growth is new project working
+      files (wallet-namecard, gebiz-alerts), not a broken knowledge graph: no concept, entity or MOC is orphaned.'
+    captured: '2026-12-06'
+    source: lint 2026-12-06
+    gist: 'Rule 5 measured on the indexed set with WORKSPACE_DIRS excluded and _system/index/log excluded as link sources:
+      16 pages with no inbound wikilink of 304. The previous cycle recorded 10/292 = 3.4%. All 16 are project working files
+      whose basenames are shared by siblings or live only inside their own repo: agent-command-centre/SESSION-FACTS.md; gebiz-alerts
+      DESIGN, PUBLIC-VARIABLES, PIPELINE and SESSION-FACTS files; ideas-box/b14-ticket-pass; research-protocol FILL-BRIEF
+      and LANE-BRIEF; sg-startup-100/BRIEF; wallet-namecard SESSION-FACTS plus four design docs and scope-locked; and sources/test-injection-source.md
+      (the resolved test fixture). No durable concept or entity is among them.'
+    next_step: 'Either link the 16 into their project pages, or extend WORKSPACE_DIRS/RESOLVER so per-project working files
+      are not graded as catalogue pages. The cheap route is the second: these are the same class the ai-studio, command-centre
+      and fx-pairs exemption already covers.'
+    log:
+    - '2026-12-06 - hermes - lint 2026-12-06: opened at 16/304 = 5.3%. Method printed so the number can be reproduced: indexed
+      pages minus WORKSPACE_DIRS, digests included, _system/index.md and root log.md excluded as link sources.'
+    cluster: meta
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: lint-r7-digest-tags
     title: 'R7: 19 rogue tag values / 31 instances on digest pages, second cycle over target — and the shipped checker cannot
       see them'
@@ -3085,6 +3234,10 @@ clusters:
       taxonomy at write time. Also fix lint/analyze_helper.py''s taxonomy harvest (restrict it to backticked declarations)
       so the rule can fail at all.'
     log:
+    - '2026-12-06 · hermes · lint 2026-12-06: 45 distinct rogue values / 54 instances on digest pages, byte-identical to the
+      last three runs — EIGHTH cycle over target. Every instance sits on a type: digest page; top values are still the two-instance
+      pairs (maintenance, incidents, spine, lactose, coach-change, gebiz, food-logging, ssh, linkedin). No canonical target
+      fits them, and the emitter is unchanged. The durable fix remains a tag allowlist on the wiki-daily-digest skill.'
     - '2026-11-29 · hermes · lint 2026-11-29: 45 distinct rogue values / 54 instances on digest pages, byte-identical to 2026-11-15
       — SEVENTH cycle over target, no movement of any kind. Every instance sits on a type: digest page. The entry''s durable
       fix is unchanged: a tag allowlist on the wiki-daily-digest skill. Seven cycles with the owner named and nothing shipped
@@ -3111,8 +3264,31 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
+  - id: lint-r8-provenance-gaps-2026-12-06
+    title: 'R8: 7 synthesis-heavy pages carry no provenance mark (75% marked vs 90% metric target)'
+    type: maintain
+    domain: meta
+    priority: p3
+    status: active
+    summary: Provenance marks 21/28 = 75% against the 90% success metric. Seven pages flagged for re-audit; none has an open
+      contradiction or a broken citation, so this is a marking gap, not a sourcing failure.
+    captured: '2026-12-06'
+    source: lint 2026-12-06
+    gist: 'Full scan, not a sample: 28 non-digest, non-source pages have sources >= 3 and a body over 1,500 chars. 21 carry
+      at least one inferred, ambiguous, extracted or unverified mark; 7 do not: entities/agreement-review-agent.md, entities/ai-native-company-framework.md,
+      entities/elfa.md, entities/gmail-inbox-system.md, entities/lionel-sim.md, entities/telegram-html-widgets.md, concepts/wash-trading-detection.md.
+      The previous report sampled 12 pages and reported zero gaps; the full scan finds them.'
+    next_step: 'Updater re-audit the 7: mark the paragraphs that are the reader''s synthesis rather than a sourced claim,
+      or add the missing citation. concepts/wash-trading-detection.md is first because it is the only non-entity and the most
+      inference-heavy.'
+    log:
+    - '2026-12-06 - hermes - lint 2026-12-06: opened on a full scan. Previous cycles sampled and passed; this run measured
+      every synthesis-heavy page.'
+    cluster: meta
+    cluster_emoji: ''
+    cluster_kind: domain
   archive:
-  - &id066
+  - &id065
     id: tool-decision-framework
     title: Define when to use Claude Chat vs Claude Code vs Hermes vs Zo
     type: discuss
@@ -3126,37 +3302,7 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
-  - &id083
-    id: lint-rejected-cleanup
-    title: 'Clear: rejected/ test artifacts from Phase 3 (lint R14)'
-    type: maintain
-    domain: meta
-    priority: p3
-    status: done
-    summary: 'Two rejected intent files in ~/wiki/_system/pending-deposits/rejected/ have been sitting for 12 days (>7d threshold):
-      1. 20260707T100300-test-04-rogue-tag.yaml 2. 20260707T100500-test-06-malformed.yaml Both are Phase 3 acceptance test
-      artifacts. Per BRAIN.md §11a, rejected/ intents >7d become task-registry entries for human review. Action: confirm deletion
-      or archive.'
-    captured: 2026-07-19
-    source: lint-cron-2026-07-19 @ R14
-    notes: 'Files were correctly rejected (rogue tag, malformed YAML). They are test artifacts with no real data. Human sign-off
-      needed to delete. UPDATE 2026-08-09 (lint cycle 5): files now 33 days old. Still awaiting human sign-off; carried forward
-      unchanged. UPDATE 2026-08-16 (lint cycle 6): status marked done — consistent with the 2026-08-12 sweep that resolved
-      the sibling Phase 3 test artifacts (injection source + contradiction flag) as "keep as permanent test". Rejected/ files
-      retained as permanent test fixtures, matching that resolution; no further lint escalation expected. UPDATE 2026-08-23
-      (lint cycle 7): verified again — files 47 days old, fixture status held, no escalation. UPDATE 2026-08-30 (lint cycle
-      8): files 54 days old, fixture status held, no escalation.'
-    log:
-    - '2026-11-29 · hermes · lint 2026-11-29: rejected/20261011T032342-brain-lint.yaml now 49 days old (rule 14 wants >7d
-      escalated). Two 2026-07-07 files also sit there but they are Phase-3 test fixtures, not real rejects. log.md at 2,000
-      lines (<5,000, no rotation). reviewer-ledger.yaml parses.'
-    - '2026-11-15 · hermes · lint 2026-11-15: 4 files in rejected/, one real intent at 34 days (20261011T032342-brain-lint.yaml,
-      the refused quantscience carousel create_source). The other three are the July test fixtures. Rule 14 escalates anything
-      past 7 days; this is the fourth report in a row naming it.'
-    cluster: meta
-    cluster_emoji: ''
-    cluster_kind: domain
-  - &id053
+  - &id052
     id: lint-injection-resolution
     title: 'Resolve: [INJECTION-SUSPECT] flag on sources/test-injection-source.md (lint R15)'
     type: maintain
@@ -3177,7 +3323,7 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
-  - &id052
+  - &id051
     id: lint-contradiction-resolution
     title: 'Resolve: self-referencing [CONTRADICTS:] flag on test-loop-engineering-pattern (lint R1)'
     type: maintain
@@ -3196,7 +3342,7 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
-  - &id057
+  - &id056
     id: lint-raw-capture-stall
     title: 'Investigate: raw/ capture pipeline produced 0 files for 2nd consecutive week (lint metric)'
     type: maintain
@@ -3217,7 +3363,7 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
-  - &id040
+  - &id039
     id: lint-raw-immutability-violation-2026-08-16
     title: 'R3 HIGH: raw/ file deleted — restore or document (lint 2026-08-16)'
     type: maintain
@@ -3346,49 +3492,6 @@ clusters:
     log:
     - '2026-09-27 · hermes · lint 2026-09-27: CLEAN — check_governance exits 0. 70 root prose files, all declared, all present,
       every governing document still read. All five files from this entry are declared in governance.yaml.'
-    cluster: meta
-    cluster_emoji: ''
-    cluster_kind: domain
-  - &id011
-    id: lint-r10-moc-staleness
-    title: 'R10: `moc` type at 28.6% stale vs <25% target (new this cycle)'
-    type: maintain
-    domain: meta
-    priority: p3
-    status: done
-    summary: 'Graded per type from parseable `updated:`. moc: 2 of 7 over 30 days = 28.6% against <25% — OVER. The stale pair:
-      mocs/sg-governance-moc.md (updated 2026-08-02, 49 days) and mocs/creative-style-moc.md (updated 2026-08-16, 35 days).
-      The other five MOCs all carry updated: 2026-09-20 — the dreamer''s 2026-09-20 run fixed 5 blank index summaries and
-      wove 5 MOCs (commit 4df3dd71), which is why the type is only just over rather than well over. Denominator 44 graded
-      dated pages; 0 undated. UPDATE 2026-09-27 (lint cycle 12): moc 1 of 7 over 30 days = 14.3% vs <25% — INSIDE target,
-      breach cleared. mocs/creative-style-moc.md was re-woven during the week and is current; mocs/sg-governance-moc.md remains
-      the single stale page at 56d. This is the mirror of last cycle: a seven-page type breaches or clears on one page, which
-      is a property of grading a small type by share rather than a content signal.'
-    captured: '2026-09-20'
-    source: lint-cron-2026-09-20 @ R10
-    resolution: 'Closed 2026-09-27 (lint cycle 12): moc 1 of 7 over 30 days = 14.3%, inside the <25% target. mocs/creative-style-moc.md
-      was re-woven and is current; mocs/sg-governance-moc.md remains stale at 56d and is the only stale MOC. A future cycle
-      raises a fresh entry if the type breaches again — on a denominator of seven, one page decides it.'
-    notes: 'First cycle this type has been over — it was 0 of 7 on 2026-09-13. The cause is not neglect but a targeted pass:
-      the dreamer update touched five MOCs and missed two, so a single-page gap now reads as a type-level breach on a denominator
-      of seven. That is a property of grading a small type by share, not a new content problem, and it is worth noting because
-      a 7-page type can breach or clear on one page. Same pass that produced the 0% last cycle.'
-    gist: 2 of 7 MOC pages have not been touched in over 30 days (28.6%) against a <25% target. Last cycle the type was 0%.
-      Five MOCs were rewritten by the dreamer on 2026-09-20 and are current; these two were not included in that pass.
-    next_step: Closed. The page to watch if the type breaches again is mocs/sg-governance-moc.md (56d, the oldest MOC); 0
-      pages of slack exists on this type.
-    researched: 2026-09-27
-    log:
-    - '2026-11-29 · hermes · lint 2026-11-29: moc 4/7 dated = 57.1% vs <25% — OVER, FIFTH cycle, unchanged for a third run.
-      Two of the four are the crypto-quant and sg-governance threads, both of which the dreamer has touched this cycle without
-      restamping updated:.'
-    - '2026-11-15 · hermes · lint 2026-11-15: moc 4/7 = 57.1% vs <25% — OVER, fourth cycle. Stale: sg-governance-moc (105d),
-      crypto-quant-moc (49d), creative-style-moc (41d), personal-systems-moc (35d). A dreamer weave pass touches these anyway
-      and is the cheapest fix.'
-    - '2026-11-01 · hermes · lint 2026-11-01: moc 2/7 = 28.6% vs <25% — still over, third cycle. The two stale members are
-      sg-governance-moc (91d) and crypto-quant-moc (35d, newly over). Seven pages is a small enough set that one refresh clears
-      the target, so this stays the cheapest of the three stale findings to close.'
-    - '2026-09-27 · hermes · lint 2026-09-27: moc 1/7 = 14.3% vs <25% — back INSIDE target. Type breach cleared, entry closed.'
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
@@ -3624,15 +3727,15 @@ clusters:
     cluster: meta
     cluster_emoji: ''
     cluster_kind: domain
-  count: 14
-  total_count: 28
-  active_count: 14
+  count: 19
+  total_count: 31
+  active_count: 19
   delegated_count: 0
-  done_count: 14
+  done_count: 12
   p0_count: 0
   p1_count: 1
   p2_count: 3
-  p3_count: 10
+  p3_count: 15
 - emoji: ''
   name: ai/ml
   kind: domain
@@ -3910,7 +4013,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id137
+  - &id135
     id: self-correcting-agent
     title: Self-Correcting Agent — Reflexion Pattern
     type: discuss
@@ -3925,7 +4028,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id129
+  - &id127
     id: hard-step-budgets
     title: Step Budgets — Turn limits + forced handoffs for multi-phase work
     type: discuss
@@ -3940,7 +4043,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id127
+  - &id125
     id: sync-barriers
     title: Sync Barriers — Wait-for-all → synthesize → deliver once
     type: discuss
@@ -3955,7 +4058,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id135
+  - &id133
     id: tools-skills-consistency
     title: Investigate why tools and skills are not consistently used — and fix it
     type: research
@@ -3970,7 +4073,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id124
+  - &id122
     id: crewai-hermes-integration
     title: Explore CrewAI integration with Hermes for agent role optimisation
     type: research
@@ -3990,7 +4093,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id122
+  - &id120
     id: explore-free-agentic-tools
     title: Explore free agentic tools — review carousel + fresh research
     type: research
@@ -4007,7 +4110,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id123
+  - &id121
     id: explore-fluid-voice
     title: Explore FluidVoice as alternative to agentic TTS/STT solutions
     type: research
@@ -4022,7 +4125,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id045
+  - &id044
     id: ai-stack-platforms-review
     title: Review all AI stack platforms for potential integration
     type: research
@@ -4040,7 +4143,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id107
+  - &id105
     id: agentic-loop-engineering
     title: Master Looping — implement Boris Cherny / Pravda loop engineering
     type: build
@@ -4069,7 +4172,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id065
+  - &id064
     id: claude-command-cheatsheet
     title: Evaluate Claude command cheat sheet for Hermes gaps
     type: discuss
@@ -4092,7 +4195,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id109
+  - &id107
     id: auto-goal-orchestration-plugin
     title: Auto-goal orchestration plugin — review proposed flow
     type: discuss
@@ -4111,7 +4214,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id105
+  - &id103
     id: agency-agents-deep-dive
     title: Deep dive on Agency Agents — install, route, and integrate 238 specialist personas
     type: discuss
@@ -4147,7 +4250,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id104
+  - &id102
     id: rokos-basilisk-deep-dive
     title: Roko's Basilisk — deep dive research topic
     type: research
@@ -4167,7 +4270,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id070
+  - &id069
     id: claude-code-loops-google-meta-ads
     title: Absorb Claude Code loop patterns from Ryze AI — ad management loops with verification gates
     type: research
@@ -4202,7 +4305,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id098
+  - &id096
     id: deepseek-v4-open-source
     title: DeepSeek-V4 Preview open-sourced — tech report + weights
     type: research
@@ -4221,7 +4324,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id095
+  - &id093
     id: orca-ade
     title: Orca — Agent Development Environment for parallel agents
     type: research
@@ -4240,7 +4343,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id093
+  - &id091
     id: kyutai-pocket-tts-evaluate
     title: Evaluate Kyutai Pocket TTS — local CPU TTS with voice cloning
     type: research
@@ -4259,7 +4362,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id068
+  - &id067
     id: anthropic-ust-claude
     title: Anthropic × UST — Claude for Physical AI
     type: discuss
@@ -4278,7 +4381,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id089
+  - &id087
     id: glm-5-eval
     title: GLM-5.2 (Z.ai) — MCP Atlas
     type: build
@@ -4300,7 +4403,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id090
+  - &id088
     id: chinese-ai-enterprise-adoption-ft
     title: FT — Global companies (DD, Siemens, Airbnb) adopting Chinese AI
     type: discuss
@@ -4320,7 +4423,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id069
+  - &id068
     id: anthropic-finance-agents
     title: Anthropic 10 Finance Agents — repo + workflow reference
     type: discuss
@@ -4340,7 +4443,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id077
+  - &id076
     id: multi-agent-orchestration-guide
     title: How to Make Agents Work Together — Multi-Agent Orchestration
     type: research
@@ -4357,7 +4460,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id063
+  - &id062
     id: i-have-adhd-claude-skill
     title: i-have-adhd — ADHD-Friendly Claude Code Skill & CLAUDE.md Workflow
     type: research
@@ -4383,7 +4486,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id071
+  - &id070
     id: systems-thinking-video-review
     title: The Revolution of Systems Thinking — video review and study notes
     type: research
@@ -4407,7 +4510,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id062
+  - &id061
     id: agentic-stack-review
     title: Agentic Stack — portable .agent/ folder (memory + skills + protocols)
     type: research
@@ -4426,7 +4529,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id059
+  - &id058
     id: mcp-host-60-minutes
     title: Build an MCP Host (5 servers, 60 min) — @datasciencebrain guide
     type: research
@@ -4447,7 +4550,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id043
+  - &id042
     id: deepseek-harness-test
     title: DeepSeek Harness v0.1 — test the agent runtime
     type: build
@@ -4472,7 +4575,7 @@ clusters:
     cluster: ai/ml
     cluster_emoji: ''
     cluster_kind: domain
-  - &id032
+  - &id031
     id: bot-mode-team-experiment
     title: Bot Mode experiment — small team of profiles working together
     type: discuss
@@ -4741,7 +4844,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id136
+  - &id134
     id: ddgs-search-fallback
     title: DDGS — DuckDuckGo web search fallback
     type: build
@@ -4756,7 +4859,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id116
+  - &id114
     id: developer-agent-codex-claude
     title: Create a developer agent profile enabling both Codex and Claude Code
     type: build
@@ -4776,7 +4879,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id103
+  - &id101
     id: kimi-code-evaluate
     title: Kimi Code — evaluate as coding agent alternative
     type: research
@@ -4802,7 +4905,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id072
+  - &id071
     id: safari-mcp-server
     title: Safari MCP Server — evaluate for web dev/QA pipeline
     type: research
@@ -4824,7 +4927,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id067
+  - &id066
     id: claude-code-v2-1-203
     title: Claude Code v2.1.203 — review and update our install
     type: build
@@ -4848,7 +4951,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id100
+  - &id098
     id: agent-reach
     title: Agent-Reach — multi-platform web & social access for AI agents
     type: research
@@ -4869,7 +4972,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id097
+  - &id095
     id: omniroute-local-gateway
     title: OmniRoute — local AI routing gateway for 231+ providers
     type: research
@@ -4890,7 +4993,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id092
+  - &id090
     id: hyperbrowser-eval
     title: Hyperbrowser — Cloud browser infra with CAPTCHA bypass for Hermes
     type: build
@@ -4911,7 +5014,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id079
+  - &id078
     id: repowise-eval
     title: Repowise — codebase intelligence MCP tool for agents
     type: build
@@ -4937,7 +5040,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id061
+  - &id060
     id: buzz-block-review
     title: Buzz — Block's self-hostable workspace for humans + agents
     type: research
@@ -4958,7 +5061,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id060
+  - &id059
     id: oh-my-hermes-review
     title: Oh My Hermes (OMH) — Hermes Agent enhancement plugin
     type: research
@@ -4976,7 +5079,7 @@ clusters:
     cluster: devops
     cluster_emoji: ''
     cluster_kind: domain
-  - &id056
+  - &id055
     id: labs-blitz-pomodoro-build
     title: Labs Blitz + Pomodoro build — awaiting Zo
     type: build
@@ -5185,7 +5288,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id125
+  - &id123
     id: openai-profiles-engage
     title: Engage with OpenAI profiles on LinkedIn
     type: create
@@ -5199,7 +5302,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id126
+  - &id124
     id: openai-application-prep
     title: Continue OpenAI application prep
     type: create
@@ -5213,7 +5316,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id088
+  - &id086
     id: ai-adoption-specialist
     title: Explore AI Adoption Specialist as career path (salaried vs independent)
     type: discuss
@@ -5231,7 +5334,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id039
+  - &id038
     id: claude-certification-review
     title: Review Claude certification pipeline and plan it out
     type: discuss
@@ -5257,7 +5360,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id035
+  - &id034
     id: cca-f-sign-agreement
     title: 'CCA-F: Sign Freelance Developer Agreement'
     type: read
@@ -5283,7 +5386,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id036
+  - &id035
     id: cca-f-register-book
     title: 'CCA-F: Register + book exam seat (Pearson VUE)'
     type: read
@@ -5308,7 +5411,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id038
+  - &id037
     id: cca-f-study-d3
     title: 'CCA-F study: D3 Claude Code Configuration & Workflows'
     type: read
@@ -5332,7 +5435,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id037
+  - &id036
     id: cca-f-study-d4
     title: 'CCA-F study: D4 Prompt Engineering & Structured Output'
     type: read
@@ -5358,7 +5461,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id031
+  - &id030
     id: cca-f-study-d2
     title: 'CCA-F study: D2 Tool Design & MCP Integration'
     type: read
@@ -5385,7 +5488,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id030
+  - &id029
     id: cca-f-study-d5
     title: 'CCA-F study: D5 Context Management & Reliability'
     type: read
@@ -5411,7 +5514,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id023
+  - &id022
     id: cca-f-exam-week-sweep
     title: CCA-F exam-week sweep + full mock
     type: read
@@ -5432,7 +5535,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id041
+  - &id040
     id: cca-f-study-d1
     title: 'CCA-F study: D1 Agentic Architecture & Orchestration'
     type: read
@@ -5453,7 +5556,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id034
+  - &id033
     id: productise-hermes-enterprise
     title: Productise Hermes setup for enterprises — 5 paths, audit-led consulting recommended
     type: research
@@ -5480,7 +5583,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id014
+  - &id013
     id: ccap-study-baseline
     title: 'CCAP study: Stage 1 baseline diagnostic v2 (14 items, 7 domains), sit, grade, build the heatmap'
     type: read
@@ -5513,7 +5616,7 @@ clusters:
     cluster: career
     cluster_emoji: ''
     cluster_kind: domain
-  - &id015
+  - &id014
     id: ccap-study-d1
     title: 'CCAP study: D1 Solution Design & Architecture (17%) - workflow vs agent, the blind spot'
     type: read
@@ -5736,7 +5839,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id080
+  - &id079
     id: nicholascrown-macro-letter
     title: Nicholas Crown — macro trading profile + The Crown Macro Letter
     type: research
@@ -5756,7 +5859,7 @@ clusters:
     cluster: crypto
     cluster_emoji: ''
     cluster_kind: domain
-  - &id055
+  - &id054
     id: market-intel-refinement-review
     title: Market Intel — refinement check-in (self-critique loop, cross-brief memory, Yahoo fallback)
     type: discuss
@@ -5921,7 +6024,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id046
+  - &id045
     id: project-idea-capture-system
     title: Project-level idea capture system — random projects/discussions storage
     type: discuss
@@ -5940,7 +6043,7 @@ clusters:
     cluster: infra
     cluster_emoji: ''
     cluster_kind: domain
-  - &id130
+  - &id128
     id: topic-role-audit
     title: P0 — Audit all topic's mapped roles, skills, crons, profiles
     type: discuss
@@ -5955,7 +6058,7 @@ clusters:
     cluster: infra
     cluster_emoji: ''
     cluster_kind: domain
-  - &id120
+  - &id118
     id: index-md-folder-optimization
     title: Implement INDEX.md folder optimization for Hermes wiki
     type: build
@@ -5970,7 +6073,7 @@ clusters:
     cluster: infra
     cluster_emoji: ''
     cluster_kind: domain
-  - &id017
+  - &id016
     id: 2026-09-12-retention-script-for-system-951-files
     title: Retention script for _system/ — 951 files governed by nothing
     type: build
@@ -5999,7 +6102,7 @@ clusters:
     cluster: infra
     cluster_emoji: ''
     cluster_kind: domain
-  - &id018
+  - &id017
     id: 2026-09-12-decide-whether-hermes-skills-gets-a
     title: Decide whether ~/.hermes/skills gets a remote
     type: decision
@@ -6283,7 +6386,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id128
+  - &id126
     id: stress-test-creative-agency
     title: Stress Test Agentic Creative Agency
     type: build
@@ -6297,7 +6400,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id073
+  - &id072
     id: toto-generator-refine
     title: Refine Toto generator — easier, explainable, profile-based, fun, productize as app
     type: build
@@ -6317,7 +6420,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id115
+  - &id113
     id: carousel-mcp-integration
     title: Explore carousels-mcp + Paper MCP for Creative Agency pipeline
     type: build
@@ -6335,7 +6438,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id114
+  - &id112
     id: improve-graphic-design
     title: Improve graphic design capabilities
     type: discuss
@@ -6351,7 +6454,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id108
+  - &id106
     id: learn-animated-websites
     title: Learn how to make animated websites
     type: research
@@ -6376,7 +6479,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id106
+  - &id104
     id: arcads-stop-motion-pipeline
     title: Arcads-style stop-motion video pipeline for Creative Agency
     type: research
@@ -6398,7 +6501,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id101
+  - &id099
     id: ig-carousel-frameworks
     title: Absorb 5 IG carousel frameworks into Creative Agency pipeline
     type: research
@@ -6426,7 +6529,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id099
+  - &id097
     id: cinematic-camera-angles
     title: Cinematic camera angles carousel — @explainingnews reference
     type: research
@@ -6445,7 +6548,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id096
+  - &id094
     id: openmontage-video-pipeline
     title: OpenMontage — open-source agentic video production system
     type: research
@@ -6468,7 +6571,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id064
+  - &id063
     id: showreel
     title: Showreel — Claude Code visual documentation plugin
     type: build
@@ -6494,7 +6597,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id087
+  - &id085
     id: telegram-games-exploration
     title: Explore creating Telegram games — landscape, tech stack, build options
     type: research
@@ -6516,7 +6619,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id082
+  - &id081
     id: genrecon-3d-reconstruction
     title: GenRecon — 8 photos to full 3D room (open-source)
     type: build
@@ -6534,7 +6637,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id081
+  - &id080
     id: interior-design-agent-tools
     title: Interior Design Agent — AI tool stack for friend's project
     type: discuss
@@ -6554,7 +6657,7 @@ clusters:
     cluster: creative
     cluster_emoji: ''
     cluster_kind: domain
-  - &id058
+  - &id057
     id: claude-code-ai-content-team
     title: Claude Code AI Company OS — 7-agent content team (@seb.ai)
     type: discuss
@@ -6670,7 +6773,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id074
+  - &id073
     id: looking-busy-website
     title: LookingBusy — interactive "pretend to work" website
     type: build
@@ -6733,7 +6836,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id054
+  - &id053
     id: mojo-1-0-milestone
     title: 'Modular 26.5: Mojo 1.0 — stable foundation, open-source compiler in 2026'
     type: research
@@ -6754,7 +6857,7 @@ clusters:
     cluster: devtools
     cluster_emoji: ''
     cluster_kind: domain
-  - &id051
+  - &id050
     id: unsloth-desktop-eval
     title: Unsloth Desktop — local LLM run/train app (Beta)
     type: build
@@ -6776,7 +6879,7 @@ clusters:
     cluster: devtools
     cluster_emoji: ''
     cluster_kind: domain
-  - &id050
+  - &id049
     id: lovable-explore
     title: Explore Lovable — AI app-builder (post-$400M Series C, $13.3B)
     type: research
@@ -6795,7 +6898,7 @@ clusters:
     cluster: devtools
     cluster_emoji: ''
     cluster_kind: domain
-  - &id042
+  - &id041
     id: labs-project-flow-refinement
     title: Labs page refinement — standard project lifecycle flow + per-project PM
     type: build
@@ -6858,7 +6961,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id110
+  - &id108
     id: exercises-dataset-integration
     title: Wire exercises-dataset into Health & Wellness profile
     type: build
@@ -6977,7 +7080,7 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   archive:
-  - &id013
+  - &id012
     id: 2026-09-17-three-work-links-drop-a-reader
     title: Three WORK links drop a reader out of the dark sector onto cream pages
     type: decision
@@ -6998,7 +7101,7 @@ clusters:
     cluster: web
     cluster_emoji: ''
     cluster_kind: domain
-  - &id012
+  - &id011
     id: 2026-09-17-feat-v2-phase1-shell-deletes-trading
     title: feat/v2-phase1-shell deletes /trading, which is live and answering 200
     type: decision
@@ -7034,7 +7137,7 @@ clusters:
   kind: domain
   items: []
   archive:
-  - &id119
+  - &id117
     id: potential-biz-ideas-master
     title: Potential Biz Ideas — 10 agent-run, low-cost business models
     type: research
@@ -7051,7 +7154,7 @@ clusters:
     cluster: business
     cluster_emoji: ''
     cluster_kind: domain
-  - &id094
+  - &id092
     id: jonathan-lok-workshop
     title: Talk to Jonathan Lok about agentic AI workshop for his kids
     type: discuss
@@ -7067,7 +7170,7 @@ clusters:
     cluster: business
     cluster_emoji: ''
     cluster_kind: domain
-  - &id085
+  - &id083
     id: ai-influencer-monetization
     title: AI Influencer Empire — monetization strategy (profit from lust)
     type: research
@@ -7103,7 +7206,7 @@ clusters:
   kind: domain
   items: []
   archive:
-  - &id078
+  - &id077
     id: unreal-engine-mcp-hermes
     title: Unreal Engine MCP for Hermes Agent — official companion skill
     type: build
@@ -7124,7 +7227,7 @@ clusters:
     cluster: creative/3d
     cluster_emoji: ''
     cluster_kind: domain
-  - &id084
+  - &id082
     id: blender-mcp-hermes
     title: Blender MCP for Hermes Agent — official + community stack
     type: build
@@ -7160,7 +7263,7 @@ clusters:
   kind: domain
   items: []
   archive:
-  - &id102
+  - &id100
     id: review-billings
     title: P0 — Review all recurring bills and subscriptions
     type: discuss
@@ -7188,7 +7291,7 @@ clusters:
   kind: domain
   items: []
   archive:
-  - &id121
+  - &id119
     id: explore-smart-internet-sites
     title: Explore fun & useful websites — AevyTV smarter internet carousel
     type: research
@@ -7218,7 +7321,7 @@ clusters:
   kind: domain
   items: []
   archive:
-  - &id044
+  - &id043
     id: zo-attio-crm-integration
     title: 'Zo integration: Attio CRM — inbound capture + webhook triggers'
     type: build
@@ -7237,7 +7340,7 @@ clusters:
     cluster: integrations
     cluster_emoji: ''
     cluster_kind: domain
-  - &id019
+  - &id018
     id: agent-account-takeover-research
     title: Research agent takeover — Telegram account + WhatsApp Business account
     type: research
@@ -7336,7 +7439,7 @@ clusters:
   kind: domain
   items: []
   archive:
-  - &id111
+  - &id109
     id: sg-governance-practice-system
     title: SG Governance Thinking Practice System
     type: build
@@ -7367,7 +7470,7 @@ clusters:
   kind: domain
   items: []
   archive:
-  - &id118
+  - &id116
     id: sg-minister-thinking-process
     title: Study Singapore Minister Thinking Process
     type: research
@@ -7529,8 +7632,6 @@ archive:
 - *id134
 - *id135
 - *id136
-- *id137
-- *id138
-updated_at: 2026-12-05 21:30:25 SGT
-total_active: 135
-total_done: 138
+updated_at: 2026-12-06 03:30:26 SGT
+total_active: 140
+total_done: 136
