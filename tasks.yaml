@@ -4701,15 +4701,14 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   - id: system-issues-open
-    title: System issues awaiting your decision (4 open, oldest 6d)
+    title: System issues awaiting your decision (3 open, oldest 3d)
     type: discuss
     domain: devops
     priority: p1
     status: active
-    summary: '4 unresolved system issue(s), oldest 6 day(s). Recurring failures: Second Brain — Index Rebuild (6h belt-and-braces);
-      📊 Health Snapshot — Daily. Unanswered asks: the 5 drafts are waiting on a merge or a close label, and that step is yours.
-      (open 6d, asked 1x); say where expense entries should go now the old CRM is frozen (my suggestion: the same chief-of-staff
-      session that han (open 3d, asked 1x).'
+    summary: '3 unresolved system issue(s), oldest 3 day(s). Recurring failures: Second Brain — Index Rebuild (6h belt-and-braces);
+      📊 Health Snapshot — Daily. Unanswered asks: say where expense entries should go now the old CRM is frozen (my suggestion:
+      the same chief-of-staff session that han (open 3d, asked 1x).'
     captured: 2026-09-14
     source: system-topic-triage cron
     notes: Written by issue_escalate.py. Closes itself when the queue empties.
@@ -7633,6 +7632,6 @@ archive:
 - *id134
 - *id135
 - *id136
-updated_at: 2026-12-06 09:30:22 SGT
+updated_at: 2026-12-06 21:30:19 SGT
 total_active: 140
 total_done: 136
