@@ -4730,13 +4730,13 @@ clusters:
     cluster_emoji: ''
     cluster_kind: domain
   - id: system-issues-open
-    title: System issues awaiting your decision (5 open, oldest 0d)
+    title: System issues awaiting your decision (5 open, oldest 1d)
     type: discuss
     domain: devops
     priority: p1
     status: active
-    summary: '5 unresolved system issue(s), oldest 0 day(s). Recurring failures: Local-only repo bundles (skills/scripts/hooks);
-      Second Brain — Index Rebuild (6h belt-and-braces); ☀️ Midday AI Brief; 📊 Health Snapshot — Daily; 🖴 Time Machine — stall
+    summary: '5 unresolved system issue(s), oldest 1 day(s). Recurring failures: Local-only repo bundles (skills/scripts/hooks);
+      OP Morning Pull; Second Brain — Index Rebuild (6h belt-and-braces); 📊 Health Snapshot — Daily; 🖴 Time Machine — stall
       watch.'
     captured: 2026-09-14
     source: system-topic-triage cron
@@ -7661,6 +7661,6 @@ archive:
 - *id134
 - *id135
 - *id136
-updated_at: 2026-12-10 16:30:55 SGT
+updated_at: 2026-12-10 21:00:35 SGT
 total_active: 142
 total_done: 136
