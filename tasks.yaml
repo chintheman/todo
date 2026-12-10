@@ -2173,6 +2173,21 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
+  - id: 2026-12-10-two-api-keys-showed-in-a
+    title: Two API keys showed in a review agent's tool output (ALPHA_VANTAGE_API_KEY, ATLASCLOUD_API_KEY)
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: A vitest process title carried environment values; pgrep -fl printed them into a session transcript. Chin decides
+      on rotation; the cause (env in a process title) can leak again
+    captured: '2026-12-10'
+    source: claude-code session
+    next_step: Ask Chin whether to rotate both keys; find why the client-jayden-app-dash npm exec vitest process title carries
+      env values; add a hook blocking pgrep -fl and ps eww
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: 2026-11-28-zo-mcp-m1-keychain-locked-token
     title: 'Zo MCP: M1 Keychain locked, token unreadable'
     type: fix
@@ -2375,14 +2390,14 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
-  count: 35
-  total_count: 39
-  active_count: 35
+  count: 36
+  total_count: 40
+  active_count: 36
   delegated_count: 0
   done_count: 4
   p0_count: 0
   p1_count: 0
-  p2_count: 33
+  p2_count: 34
   p3_count: 2
 - emoji: ''
   name: meta
@@ -7646,6 +7661,6 @@ archive:
 - *id134
 - *id135
 - *id136
-updated_at: 2026-12-10 15:30:38 SGT
-total_active: 141
+updated_at: 2026-12-10 16:30:55 SGT
+total_active: 142
 total_done: 136
