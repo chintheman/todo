@@ -1883,6 +1883,20 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
+  - id: 2026-12-10-carnival-space-draw-design-options-tonight
+    title: 'Carnival space draw: design options tonight, Chin picks 11 Dec morning'
+    type: fix
+    domain: ops
+    priority: p2
+    status: active
+    summary: Step 6 (space draw build) cannot start before Chin picks; a late pick moves the 11 Dec target for step 6
+    captured: '2026-12-10'
+    source: claude-code session
+    next_step: Run the space draw design round (testing/phase3-brief.md) in Claude Design and send labelled options to Chin
+      tonight
+    cluster: ops
+    cluster_emoji: ''
+    cluster_kind: domain
   - id: 2026-09-19-concierge-bot-is-dormant-revival-needs
     title: 'Concierge bot is dormant: revival needs 3 gaps closed first'
     type: fix
@@ -2361,14 +2375,14 @@ clusters:
     cluster: ops
     cluster_emoji: ''
     cluster_kind: domain
-  count: 34
-  total_count: 38
-  active_count: 34
+  count: 35
+  total_count: 39
+  active_count: 35
   delegated_count: 0
   done_count: 4
   p0_count: 0
   p1_count: 0
-  p2_count: 32
+  p2_count: 33
   p3_count: 2
 - emoji: ''
   name: meta
@@ -7632,6 +7646,6 @@ archive:
 - *id134
 - *id135
 - *id136
-updated_at: 2026-12-09 21:30:43 SGT
-total_active: 140
+updated_at: 2026-12-10 15:30:38 SGT
+total_active: 141
 total_done: 136
