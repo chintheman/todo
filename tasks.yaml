@@ -4736,8 +4736,8 @@ clusters:
     priority: p1
     status: active
     summary: '5 unresolved system issue(s), oldest 1 day(s). Recurring failures: Local-only repo bundles (skills/scripts/hooks);
-      OP Morning Pull; Second Brain — Index Rebuild (6h belt-and-braces); 📊 Health Snapshot — Daily; 🖴 Time Machine — stall
-      watch.'
+      Second Brain — Index Rebuild (6h belt-and-braces); ⏳ Decision Follow-Ups; 📊 Health Snapshot — Daily; 🖴 Time Machine
+      — stall watch.'
     captured: 2026-09-14
     source: system-topic-triage cron
     notes: Written by issue_escalate.py. Closes itself when the queue empties.
@@ -7661,6 +7661,6 @@ archive:
 - *id134
 - *id135
 - *id136
-updated_at: 2026-12-10 21:00:35 SGT
+updated_at: 2026-12-11 09:00:33 SGT
 total_active: 142
 total_done: 136
